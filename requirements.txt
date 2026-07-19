@@ -1,0 +1,7 @@
+scikit-learn>=1.3
+numpy>=1.24
+
+# optional — dense retrieval
+# sentence-transformers>=3.0
+# optional — real LLM generation
+# openai>=1.0

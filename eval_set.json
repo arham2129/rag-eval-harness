@@ -1,0 +1,132 @@
+[
+  {
+    "question": "What happens if I pay my tuition fee late?",
+    "gold_doc": "fee_policy.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "How many installments can my semester fee be split into?",
+    "gold_doc": "fee_policy.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "Can I get a refund if I drop a course after a month?",
+    "gold_doc": "fee_policy.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "What do I need to submit to apply for a fee installment plan?",
+    "gold_doc": "fee_policy.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "How do I register for the university bus service?",
+    "gold_doc": "transport_service.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "What should I do if I lose my bus card?",
+    "gold_doc": "transport_service.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "Where can I complain about a bus driver?",
+    "gold_doc": "transport_service.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "How many books can an undergraduate borrow and for how long?",
+    "gold_doc": "library_rules.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "Is the library open on Saturday?",
+    "gold_doc": "library_rules.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "Can I take a journal issue home from the library?",
+    "gold_doc": "library_rules.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "How do I book a group study room?",
+    "gold_doc": "library_rules.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "What time do the hostel gates close at night?",
+    "gold_doc": "hostel_rules.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "What is required for overnight leave from the hostel?",
+    "gold_doc": "hostel_rules.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "Who gets preference in hostel room allotment?",
+    "gold_doc": "hostel_rules.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "What attendance percentage do I need to sit the final exam?",
+    "gold_doc": "exam_regulations.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "I missed my midterm because I was sick, what can I do?",
+    "gold_doc": "exam_regulations.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "What is the penalty for using a phone in the exam hall?",
+    "gold_doc": "exam_regulations.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "How long do I have to request rechecking of my paper?",
+    "gold_doc": "exam_regulations.txt",
+    "tag": "lexical"
+  },
+  {
+    "question": "Is there a curfew at the dorms?",
+    "gold_doc": "hostel_rules.txt",
+    "tag": "paraphrase"
+  },
+  {
+    "question": "Can my friend come up to where I sleep on campus?",
+    "gold_doc": "hostel_rules.txt",
+    "tag": "paraphrase"
+  },
+  {
+    "question": "How much does it cost if I return a borrowed title past its due date?",
+    "gold_doc": "library_rules.txt",
+    "tag": "paraphrase"
+  },
+  {
+    "question": "What proportion of the total marks does the end-of-term paper carry?",
+    "gold_doc": "exam_regulations.txt",
+    "tag": "paraphrase"
+  },
+  {
+    "question": "Do I need to clear my outstanding balance before getting my degree documents?",
+    "gold_doc": "fee_policy.txt",
+    "tag": "paraphrase"
+  },
+  {
+    "question": "When is the weekly food menu published?",
+    "gold_doc": "hostel_rules.txt",
+    "tag": "paraphrase"
+  },
+  {
+    "question": "I was hospitalized during assessments, is there any remedy?",
+    "gold_doc": "exam_regulations.txt",
+    "tag": "paraphrase"
+  },
+  {
+    "question": "Which pickup point does my ride stop at?",
+    "gold_doc": "transport_service.txt",
+    "tag": "paraphrase"
+  }
+]
