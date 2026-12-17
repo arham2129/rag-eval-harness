@@ -1,7 +1,6 @@
 """Core RAG evaluation harness: chunking, retrievers, retrieval metrics."""
 from __future__ import annotations
 
-import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -25,12 +24,16 @@ def chunk_document(doc_id: str, text: str, chunk_size: int = 120,
     Overlap prevents an answer sentence from being split across a chunk
     boundary and lost to retrieval.
     """
-    words = re.split(r"\s+", text.strip())
+    if not 0 <= overlap < chunk_size:
+        raise ValueError("Expected 0 <= overlap < chunk_size")
+    words = text.split()
     chunks, start, cid = [], 0, 0
     step = chunk_size - overlap
     while start < len(words):
         piece = " ".join(words[start:start + chunk_size])
         chunks.append(Chunk(doc_id, cid, piece))
+        if start + chunk_size >= len(words):
+            break
         cid += 1
         start += step
     return chunks
